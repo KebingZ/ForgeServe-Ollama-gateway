@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ForgeServe Console</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <header>
+        <div>
+          <p class="eyebrow">SELF-HOSTED INFERENCE GATEWAY</p>
+          <h1>ForgeServe</h1>
+        </div>
+        <div class="header-actions">
+          <button id="new-chat" type="button" class="secondary compact">New chat</button>
+          <span id="status" class="status">idle</span>
+        </div>
+      </header>
+
+      <section class="settings">
+        <label>
+          API key
+          <input id="api-key" type="password" placeholder="fs_live_..." autocomplete="off" />
+        </label>
+        <label>
+          Model (optional)
+          <input id="model" type="text" placeholder="active model" />
+        </label>
+      </section>
+
+      <section id="messages" class="messages" aria-live="polite">
+        <article class="message assistant">
+          <small>ForgeServe</small>
+          Enter an API key, then chat with the configured model over real SSE streaming.
+        </article>
+      </section>
+
+      <form id="chat-form" class="composer">
+        <textarea id="prompt" rows="3" placeholder="Ask the self-hosted model..." required></textarea>
+        <div class="actions">
+          <button id="stop" type="button" class="secondary" disabled>Stop</button>
+          <button id="send" type="submit">Send</button>
+        </div>
+      </form>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>

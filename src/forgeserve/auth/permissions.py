@@ -1,0 +1,6 @@
+CHAT_WRITE = "chat:write"
+MODELS_READ = "models:read"
+MODELS_WRITE = "models:write"
+
+DEFAULT_SCOPES = frozenset({CHAT_WRITE, MODELS_READ})
+ADMIN_SCOPES = frozenset({CHAT_WRITE, MODELS_READ, MODELS_WRITE})

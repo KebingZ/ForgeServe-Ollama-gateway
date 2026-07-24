@@ -1,0 +1,11 @@
+apiVersion: 1
+
+providers:
+  - name: ForgeServe
+    orgId: 1
+    folder: ForgeServe
+    type: file
+    disableDeletion: false
+    editable: true
+    options:
+      path: /var/lib/grafana/dashboards
