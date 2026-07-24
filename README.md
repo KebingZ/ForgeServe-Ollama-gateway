@@ -2,6 +2,15 @@
 
 > A production-oriented inference gateway for serving self-hosted language models with authentication, streaming, admission control, persistence and observability.
 
+ForgeServe is a production-oriented gateway for serving self-hosted language models. It
+demonstrates the systems around an LLM rather than hiding them behind a third-party AI API:
+streaming, authentication, admission control, failure recovery, persistence, telemetry, and
+repeatable load testing.
+
+The gateway has first-class clients for native Ollama and OpenAI-compatible vLLM servers. A
+deterministic mock remains available for automated tests, but the included laptop configuration
+uses a real Ollama model.
+
 [![CI](https://github.com/KebingZ/ForgeServe-Ollama-gateway/actions/workflows/ci.yml/badge.svg)](https://github.com/KebingZ/ForgeServe-Ollama-gateway/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/Python-3.12-blue)
 ![FastAPI](https://img.shields.io/badge/FastAPI-0.115+-009688)
@@ -32,17 +41,6 @@
 - Prometheus metrics, Grafana dashboards and structured logs
 - Automated unit, integration and reliability tests
 
-
-# ForgeServe
-
-ForgeServe is a production-oriented gateway for serving self-hosted language models. It
-demonstrates the systems around an LLM rather than hiding them behind a third-party AI API:
-streaming, authentication, admission control, failure recovery, persistence, telemetry, and
-repeatable load testing.
-
-The gateway has first-class clients for native Ollama and OpenAI-compatible vLLM servers. A
-deterministic mock remains available for automated tests, but the included laptop configuration
-uses a real Ollama model.
 
 ## Engineering highlights
 
