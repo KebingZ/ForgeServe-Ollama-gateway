@@ -35,5 +35,20 @@ jobs:
       - name: MyPy
         run: mypy src
 
-      - name: Pytest
-        run: pytest
+      - name: Pytest with coverage
+        run: pytest --cov=forgeserve --cov-report=term-missing
+
+      - name: Prepare Docker environment
+        run: cp .env.example .env
+
+      - name: Validate Docker Compose
+        run: docker compose config
+
+      - name: Build containers
+        run: docker compose build api frontend
+
+      - name: Start dependencies
+        run: docker compose up -d postgres redis
+
+      - name: Run migrations
+        run: docker compose run --rm api alembic upgrade head
